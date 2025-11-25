@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "302253235206",
+    "project_id": "e-agribusiness-3c7b8",
+    "storage_bucket": "e-agribusiness-3c7b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302253235206:android:3a231bf0784a40f922f787",
+        "android_client_info": {
+          "package_name": "com.example.e_agribusiness"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "302253235206-esg9t22klhpbj4dl3i7e01t6s678shlu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBurFBemBuOVN3gnsHTwv8pQc23GN0PoD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "302253235206-esg9t22klhpbj4dl3i7e01t6s678shlu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "302253235206-qvtgl82smmdeg6btg6a67j2tbesabos2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.eAgribusiness"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
